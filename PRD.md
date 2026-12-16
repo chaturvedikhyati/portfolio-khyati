@@ -57,7 +57,7 @@ Patterns: masked line reveal for display text, outline echoes wiping in with cli
 
 Outline echoes are decorative and always render the whole word (PORTFOLIO, RESUME, WORK); the crop comes from the column they sit in, never from a truncated string.
 4. Resume `#resume` — education timeline and technical skills on forest, amber experience card crossing into the cream block below.
-5. Achievements, Tools & Deployment, Focus Areas on cream.
+5. Achievements & Leadership, Certifications, Tools & Deployment, Focus Areas on cream.
 6. Selected Work `#work` — marquee band, filter chips, five editorial rows, project drawer with deep links.
 7. Contact `#contact` — ink footer, availability line, three large link rows, copy-email button, back-to-top cue.
 
@@ -76,6 +76,9 @@ Identity: Khyati Chaturvedi, AI Developer / Software Development Engineer (SDE) 
 | Internship | Web Development Intern, EduFutura Technologies Pvt. Ltd., Kanpur, September 2026 - November 2026 |
 | Certificate | https://drive.google.com/file/d/1inOFTfhYNzUqhdwLoyV4K81PbDzQ3vup/view?usp=sharing |
 | Letter of Recommendation | https://drive.google.com/file/d/1geW_xoZ8QOtRgMqCFi4FQ4AWP8Q7G3se/view?usp=sharing |
+| Diploma in Programming (IIT Madras BS Degree, Sep 2026) | https://drive.google.com/file/d/1RQQmR6D9Dp9oAsUfqyd_p5u8ZTZxeekA/view?usp=sharing |
+| Advanced Certificate in Machine Learning and Data Science (IITM CODE) | https://drive.google.com/file/d/1lOQqgbGgmkyMxQD5bvyAXjUTqH7DMiyt/view?usp=sharing |
+| Advanced Certificate in Programming and Application Development (IITM CODE) | https://drive.google.com/file/d/1BecqXn2YKK2pWUtfpZG2TbindfX-_BZn/view?usp=sharing |
 
 Projects, in order, exactly five: Suraksha (Apr 2026), LLM Data Analyzer (May 2026), Sales Forecasting (May 2026), SmartSac (May 2026), Expense Tracker (Feb 2026). The Sales Forecasting repository is spelled `Sales-Forcasting` on GitHub; that spelling is intentional and must not be corrected.
 

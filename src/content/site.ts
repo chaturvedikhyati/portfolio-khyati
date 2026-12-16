@@ -353,6 +353,32 @@ export const achievements: readonly TimelineEntry[] = [
   },
 ] as const;
 
+export type Certification = {
+  title: string;
+  issuer: string;
+  date?: string;
+  href: string;
+};
+
+export const certifications: readonly Certification[] = [
+  {
+    title: "Diploma in Programming",
+    issuer: "IIT Madras BS Degree",
+    date: "Sep 2026",
+    href: "https://drive.google.com/file/d/1RQQmR6D9Dp9oAsUfqyd_p5u8ZTZxeekA/view?usp=sharing",
+  },
+  {
+    title: "Advanced Certificate in Machine Learning and Data Science",
+    issuer: "IITM CODE",
+    href: "https://drive.google.com/file/d/1lOQqgbGgmkyMxQD5bvyAXjUTqH7DMiyt/view?usp=sharing",
+  },
+  {
+    title: "Advanced Certificate in Programming and Application Development",
+    issuer: "IITM CODE",
+    href: "https://drive.google.com/file/d/1BecqXn2YKK2pWUtfpZG2TbindfX-_BZn/view?usp=sharing",
+  },
+] as const;
+
 export const focusAreas: readonly FocusArea[] = [
   { icon: "brain", label: "AI / ML Engineering", lines: ["AI / ML", "Engineering"] },
   { icon: "server", label: "Backend & APIs", lines: ["Backend", "& APIs"] },
@@ -401,5 +427,15 @@ export const jsonLd = {
     name: "Indian Institute of Technology Madras",
   },
   knowsAbout: skills.flatMap((group) => group.items.map((item) => item.full)),
+  hasCredential: certifications.map((cert) => ({
+    "@type": "EducationalOccupationalCredential",
+    name: cert.title,
+    credentialCategory: "certificate",
+    recognizedBy: {
+      "@type": "Organization",
+      name: cert.issuer,
+    },
+    url: cert.href,
+  })),
   sameAs: [contact.github, contact.linkedin],
 } as const;
